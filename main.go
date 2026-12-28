@@ -114,6 +114,7 @@ func main() {
 
 	config := &tls.Config{
 		Certificates: []tls.Certificate{ck},
+		NextProtos:   []string{"h2", "http/1.1"},
 		EncryptedClientHelloKeys: []tls.EncryptedClientHelloKey{
 			{
 				Config:      echConfig,
